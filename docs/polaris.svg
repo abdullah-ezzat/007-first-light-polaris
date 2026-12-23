@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="324" viewBox="0 0 1280 324" role="img" aria-labelledby="title desc">
+  <title id="title">Polaris for 007 First Light</title>
+  <desc id="desc">Twelve gold paths cross at a four-point star on a midnight blue field.</desc>
+  <defs>
+    <radialGradient id="sky" cx="79%" cy="42%" r="66%">
+      <stop stop-color="#233453"/><stop offset=".5" stop-color="#101c30"/><stop offset="1" stop-color="#080f1c"/>
+    </radialGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#ffd374" stop-opacity=".75"/><stop offset=".23" stop-color="#ffb830" stop-opacity=".23"/>
+      <stop offset="1" stop-color="#ffac43" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".85" fill="#91b0dd" opacity=".29"/>
+    </pattern>
+    <path id="spark" d="M0 -9 1.7 -1.7 9 0 1.7 1.7 0 9 -1.7 1.7 -9 0 -1.7 -1.7Z" fill="#fff6d3"/>
+  </defs>
+  <rect width="1280" height="324" rx="18" fill="url(#sky)"/>
+  <rect x="560" width="720" height="324" rx="18" fill="url(#grid)"/>
+  <g stroke="#879fc9" fill="none" opacity=".32">
+    <circle cx="1006" cy="137" r="88"/><circle cx="1006" cy="137" r="128" stroke-dasharray="2 6"/>
+    <circle cx="1006" cy="137" r="185"/><circle cx="1006" cy="137" r="275"/>
+    <path d="M660 137H1240M1006 0V324M761 0 1260 282"/>
+  </g>
+  <g fill="none">
+    <path d="M600 350 C680 340 925 185 1006 137 S1180 -80 1360 -225" stroke="#fff0be" stroke-width="1.10" opacity="0.35"/>
+    <path d="M637 350 C717 326 911 193 1006 137 S1180 -71 1360 -197" stroke="#f9b952" stroke-width="1.31" opacity="0.40"/>
+    <path d="M674 350 C754 312 897 201 1006 137 S1180 -62 1360 -169" stroke="#f9b952" stroke-width="1.52" opacity="0.46"/>
+    <path d="M711 350 C791 298 883 209 1006 137 S1180 -53 1360 -141" stroke="#f9b952" stroke-width="1.73" opacity="0.52"/>
+    <path d="M748 350 C828 284 869 217 1006 137 S1180 -44 1360 -113" stroke="#fff0be" stroke-width="1.94" opacity="0.57"/>
+    <path d="M785 350 C865 270 855 225 1006 137 S1180 -35 1360 -85" stroke="#f9b952" stroke-width="2.15" opacity="0.63"/>
+    <path d="M822 350 C902 256 841 233 1006 137 S1180 -26 1360 -57" stroke="#f9b952" stroke-width="2.36" opacity="0.68"/>
+    <path d="M859 350 C939 242 827 241 1006 137 S1180 -17 1360 -29" stroke="#f9b952" stroke-width="2.57" opacity="0.73"/>
+    <path d="M896 350 C976 228 813 249 1006 137 S1180 -8 1360 -1" stroke="#fff0be" stroke-width="2.78" opacity="0.79"/>
+    <path d="M933 350 C1013 214 799 257 1006 137 S1180 1 1360 27" stroke="#f9b952" stroke-width="2.99" opacity="0.84"/>
+    <path d="M970 350 C1050 200 785 265 1006 137 S1180 10 1360 55" stroke="#f9b952" stroke-width="3.20" opacity="0.90"/>
+    <path d="M1007 350 C1087 186 771 273 1006 137 S1180 19 1360 83" stroke="#f9b952" stroke-width="3.41" opacity="0.95"/>
+  </g>
+  <circle cx="1006" cy="137" r="112" fill="url(#halo)"/>
+  <g transform="translate(1006 137)">
+    <path d="M0 -78 9 -11 67 0 9 10 0 78 -9 10 -67 0 -9 -11Z" fill="#fff6d2"/>
+    <path d="M-34 -34 0 -6 34 -34 6 0 34 34 0 6 -34 34 -6 0Z" fill="#fff"/>
+    <circle r="9" fill="#fff"/>
+  </g>
+  <g fill="#e8f1fc">
+    <circle cx="765" cy="82" r="2"/><circle cx="1190" cy="195" r="3"/><circle cx="1120" cy="248" r="1.6"/>
+    <circle cx="629" cy="193" r="1.6"/><circle cx="840" cy="49" r="1.9"/><circle cx="678" cy="272" r="2"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="68" y="56" width="46" height="4" rx="2" fill="#ffc461"/>
+    <text x="130" y="65" font-size="20" font-weight="700" letter-spacing="5" fill="#ffc461">007 FIRST LIGHT</text>
+    <text x="60" y="198" font-family="Arial, sans-serif" font-size="124" font-weight="900" letter-spacing="1" fill="#f1f6ff">POLARIS</text>
+    <text x="69" y="262" font-size="30" font-weight="500" fill="#b9cce8">Startup fix and parallel shaders</text>
+    <text x="1230" y="285" font-family="Consolas, monospace" text-anchor="end" font-size="18" letter-spacing="2" fill="#bbcee4">BUILD 1.1.1</text>
+  </g>
+</svg>

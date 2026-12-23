@@ -1,0 +1,25 @@
+# Runtime and third-party files always stay local.
+*.exe
+*.dll
+*.zip
+*.7z
+*.rar
+*.bak
+*.ini
+*.dmp
+*.log
+*.bin
+*.cache*
+*.dat
+*.sav
+*.rne
+*.pdb
+.env*
+Retail/
+Runtime/
+RX590-*/
+.polaris-*/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

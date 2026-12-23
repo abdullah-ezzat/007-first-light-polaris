@@ -1,0 +1,53 @@
+name: Compatibility report
+description: Report a launch failure, shader stall or graphics problem.
+title: "[Compatibility] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for testing. Please leave game files, DLLs, dumps, saved games,
+        account IDs and personal paths out of public reports.
+  - type: input
+    id: versions
+    attributes:
+      label: Game and Polaris versions
+      placeholder: "1.1.1.0 / v1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: GPU, VRAM, CPU and system RAM
+      placeholder: "RX 590 8 GB, Ryzen 5 3600, 16 GB RAM"
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows and AMD driver versions
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Where did it happen?
+      options:
+        - Install or Check
+        - Parallel mode
+        - Serial mode
+        - Both launch modes
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps and results
+      description: Include the last percentage, time spent waiting and whether the other launcher worked.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Error message
+      description: Paste just the relevant lines. Remove account names and file paths.
+      render: text
